@@ -6,6 +6,9 @@
   Exploratory Formula 1 data analysis and visualization
 </p>
 
+> [!WARNING]
+> This project is no longer updated or maintained. Since October 2026, F1 requires an F1 TV login for the live-timing archive. Thus, some notebooks only work partly, and may break entirely in the future.
+
 <p align="center">
   <a href="#contents">Contents</a> |
   <a href="#installation">Installation</a> |
